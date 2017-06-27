@@ -2,11 +2,13 @@
 
 ### Bouteille
 La bouteille a due être découpée pour sortir le mélange solidifié.
+
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_1.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_3.jpg" height="300">
 
 ### Cylindre Bicolor
 Une première couche de mélange est moulée et compressée. Puis une seconde couche avec une autre taille de granulat est moulée par-dessus.
+
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bicolor_1.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bicolor_2.jpg" height="300">
 
