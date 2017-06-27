@@ -33,10 +33,12 @@ Le but est de proposer aux makers, bricoleurs, créateurs, maquettistes et à to
 * **...va sur le wiki et édité le (en haut à droite de la page) pour ajouter les liens de tes documentations, photos, articles, publications de réseaux sociaux...**
 
 ## Tu veux aller plus loin ? Plus d'infos :
-* [[Applications existantes pour les pneus usagés|Applications existantes]]
-* [[Suggestion box : Idées de création avec le starter kit|Suggestion box]]
-* [[Récupération & Recyclage des pneus|Récupération & recyclage]]
-* [[Transformation et utilisation des matières du pneu|Transformation & utilisation]]
+* [[Tutoriel d'utilisation|Tutoriel d'utilisation]]
+* [[Suggestion box|Suggestion box]]
+* [[Précautions & toxicité ?|Précautions & toxicité ?]]
+* [[Exemples de réalisations|Exemples de réalisations]]
+* [[Comment contribuer ?|Comment contribuer ?]]
+* [Groupe Facebook autour du Starter kit Aliapur](https://www.facebook.com/groups/638439859686467/)
 
 ## What is Aliapur ?
-[Aliapur](https://www.aliapur.fr) is the leader company in the field of recovering end-of-life tyres in France. It is a Public Limited Company whose founding members are Bridgestone, Continental, Dunlop Goodyear, Kléber, Michelin and Pirelli.
+[Aliapur](https://www.aliapur.fr) est la principale filière chargée de la valorisation des pneus usagés en France. Cette société anonyme a été fondée en 2003 par Bridgestone, Continental, Dunlop Goodyear, Kléber, Michelin et Pirelli, dans le cadre du principe de responsabilité élargie du producteur (REP).
