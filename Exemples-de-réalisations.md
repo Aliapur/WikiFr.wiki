@@ -1,0 +1,19 @@
+## Cette page est faite pour vous inspirer des réalisations expérimentées par les possesseurs du starter kit, elle est a implémentée avec vos propres créations
+
+### Bouteille
+La bouteille a due être découpée pour sortir le mélange solidifié.
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_3.jpg" height="300">
+
+### Cylindre Bicolor
+Une première couche de mélange est moulée et compressée. Puis une seconde couche avec une autre taille de granulat est moulée par-dessus.
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bicolor_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bicolor_2.jpg" height="300">
+
+### Disque
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/wheel_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/wheel_3.jpg" height="300">
+
+### Divers
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/heart_1.jpg" height="300">
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/star_1.jpg" height="300">
