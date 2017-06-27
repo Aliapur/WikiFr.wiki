@@ -1,5 +1,5 @@
 ## [[Home|Home]]
-### English version
+### [English version](https://github.com/Aliapur/Wiki/wiki)
 ## Starter Kit
 * [[First steps with the kit|Tutoriel d'utilisation]]
 * [[Suggestion box|Suggestion box]]
