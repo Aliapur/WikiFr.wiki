@@ -1,3 +1,5 @@
+### **Le wiki est en cours de traduction EN -> FR, aide-nous à le compléter !**
+
 # Voici le wiki dédié au starter kit Aliapur et aux ré-utilisations de pneus usagés
 
 ![](https://framapic.org/QEGGnyn6EnRw/CULP4djMPTBC?dl)
