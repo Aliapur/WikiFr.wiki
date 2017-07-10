@@ -25,5 +25,5 @@ Le kit est proposé gratuitement aux makers, bricoleurs, créateurs, maquettiste
 * [[Comment contribuer ?|Comment contribuer ?]]
 * [Groupe Facebook autour du Starter kit Aliapur](https://www.facebook.com/groups/638439859686467/)
 
-## U'est-ce qu'Aliapur ?
+## Qu'est-ce qu'Aliapur ?
 [Aliapur](https://www.aliapur.fr) est la principale filière chargée de la valorisation des pneus usagés en France. Cette société anonyme a été fondée en 2003 par Bridgestone, Continental, Dunlop Goodyear, Kléber, Michelin et Pirelli, dans le cadre du principe de responsabilité élargie du producteur (REP).
