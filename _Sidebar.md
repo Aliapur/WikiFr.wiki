@@ -1,6 +1,7 @@
 ## [[Home|Home]]
 ### [English version (complet)](https://github.com/Aliapur/Wiki/wiki)
 ## Le kit d'essai
+* [[Contenu du kit|Le kit]]
 * [[Premiers pas avec le kit|Tutoriel d'utilisation]]
 * [[Idées d'utilisations|Suggestion box]]
 * [[Précautions & toxicité ?|Précautions & toxicité ?]]
