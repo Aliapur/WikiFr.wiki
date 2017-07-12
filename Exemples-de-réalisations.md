@@ -1,5 +1,11 @@
 ## Cette page est faite pour vous inspirer des réalisations expérimentées par les possesseurs du starter kit, elle est a implémentée avec vos propres créations
 
+### Quille de Mölkky
+
+[Tutoriel](https://hackmd.io/s/S1-GNAvzW#-essayer-de-mouler-des-quilles-de-m%C3%B6lkky-)
+
+<img src="https://framapic.org/IwksVm92n3p5/2vsJJC2vgnzz" height="300">
+
 ### Bouteille
 La bouteille a due être découpée pour sortir le mélange solidifié.
 
