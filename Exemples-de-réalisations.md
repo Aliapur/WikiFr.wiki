@@ -6,6 +6,12 @@
 
 <img src="https://framapic.org/IwksVm92n3p5/2vsJJC2vgnzz" height="300">
 
+### Tapis d'entrée
+
+[Tutoriel](https://hackmd.io/s/S1-GNAvzW#-tapis-pour-la-mce-lieu-de-l%E2%80%99%C3%A9v%C3%A9nement-)
+
+<img src="http://i.imgur.com/9jFE6lD.jpg" height="300">
+
 ### Bouteille
 La bouteille a due être découpée pour sortir le mélange solidifié.
 
