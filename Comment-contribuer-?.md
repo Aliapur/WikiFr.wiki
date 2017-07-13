@@ -10,6 +10,6 @@
 
 * Si aucune de ces solutions ne te convient, envoie-nous un mail à **wiki@aliapur.fr** avec tes questions & contributions
 
-## Et rejoins [le groupe Facebook dédié au recyclage de pneus](https://www.facebook.com/groups/638439859686467/) pour échanger
+### Et rejoins [le groupe Facebook dédié](https://www.facebook.com/groups/638439859686467/) pour échanger avec la communauté !
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/banniere1.png" width="800">
