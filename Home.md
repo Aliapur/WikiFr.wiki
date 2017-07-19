@@ -3,7 +3,7 @@
 ## Wiki dédié aux réutilisations de pneus usagés
 
 ### Objectifs de cette plateforme
-* Proposé un état de l'art des réutilisations de pneus usagés
+* Proposer un état de l'art des réutilisations de pneus usagés
 * Inspirer de nouveaux produits/projets qui donnent une seconde vie aux pneus
 * Promouvoir une démarche ouverte dans la réutilisation des déchets #openwaste
 
