@@ -1,6 +1,6 @@
 ## Partage tes idées, tes conseils et tes créations
 
-* **AMELIORE le wiki avec des conseils sur le prcodédé, sur les réutilisations, sur les précisions techniques...**
+* **AMELIORE le wiki en le traduisant en français ou avec des conseils sur le procédé, sur les réutilisations, sur les précisions techniques...**
 > Pour éditer le wiki il faut avoir un compte GitHub puis cliquer sur le bouton en haut à droite de chaque page
 
 > Débutant sur GitHub ? [Essaye ce tuto de 10min](https://guides.github.com/activities/hello-world/)
