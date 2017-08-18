@@ -1,7 +1,7 @@
 Voici une liste d'appilications développées à base de pneus usés et les produits issus de son recyclage. Certaines sont exploitées à échelle industrielle tandis que d'autres sont des prototypes. La diversité des débouchés montre tout le potentiel de ces "déchets". C'est une liste non exhaustive à implémenter...
 
 ## Travaux publics
-* Ecran acoustiques
+* Ecrans acoustiques
 <img src="https://www.aliapur.fr/sites/default/files/Ecran%20acoustique%201_%281%29.jpg" height="250">
 
 * Enrobés routiers
@@ -16,7 +16,7 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 
 * Filtration d'eau
 
-<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="250"> <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic2.JPG" height="250">
+<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="250"><img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic2.JPG" height="250">
 
 ### Loisir
 * Pistes d'athlétisme
@@ -36,7 +36,7 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Synthetic%20turf/synthetic_turf_1.jpg" height="250">
 
 ### Divers
-* Impression 3D
+* Impression 3D - [[3D printed pouff|3D printed pouff]]
 <img src="https://github.com/RatZillaS/Aliapur/raw/master/pictures/rubber_pouff-2.jpg" height="250">
 
 * Pièces auto (en cours de développement)
