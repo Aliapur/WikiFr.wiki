@@ -10,7 +10,6 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/eclise.jpg" height="250">
 
 * Bétons
-* [Carrières](https://www.aliapur.fr/fr/les-applications/applications/carriere)
 * Murs de soutènement
 <img src="https://www.aliapur.fr/sites/default/files/3%20mur_%281%29.jpg" height="250">
 
