@@ -42,7 +42,7 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 * Impression 3D - [[3D printed pouff|3D printed pouff]]
 <img src="https://github.com/RatZillaS/Aliapur/raw/master/pictures/rubber_pouff-2.jpg" height="250">
 
-* Pièces auto (en cours de développement)
+* [[Pièces auto|Pièces automobiles]] (en cours de développement)
 <img src="https://www.aliapur.fr/sites/default/files/1%20capot_%281%29.jpg" height="250">
 
 * Pare-battage de bateau
