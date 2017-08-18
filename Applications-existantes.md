@@ -18,6 +18,9 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 
 <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="220"> <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic2.JPG" height="220">
 
+* Earthship - écoconstruction à très bas coût et autosuffisant
+<img src="http://earthship.com/image?format=raw&id=300&type=orig&view=image" height="250">
+
 ### Loisir
 * Pistes d'athlétisme
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Athletics%20tracks/Athletics_tracks.jpg" height="250">
