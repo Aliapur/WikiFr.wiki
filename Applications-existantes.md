@@ -25,17 +25,17 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 * Pistes d'athlétisme
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Athletics%20tracks/Athletics_tracks.jpg" height="250">
 
-* [Panneaux ballistqiues](https://www.range-systems.com/commercial/ballistic-rubber/)
+* Panneaux ballistiques [Lien externe](https://www.range-systems.com/commercial/ballistic-rubber/)
 <img src="https://www.range-systems.com/wp-content/uploads/2017/06/Dura-Panel.jpg" height="250">
 
 * Sols équestres
 <img src="https://www.aliapur.fr/sites/default/files/6%20-%20SE_%281%29.jpg" height="250">
 
-* Aire de jeu
+* Aires de jeu
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Playgrounds/playground_2.jpg" height="250"> <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Playgrounds/playground_1.jpg" height="250">
 
-* Stade synthétique
+* Stades synthétiques
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Applications/Synthetic%20turf/synthetic_turf_1.jpg" height="250">
 
 ### Divers
