@@ -16,7 +16,7 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 
 * Filtration d'eau
 
-<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="250"><img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic2.JPG" height="250">
+<img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="220"><img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic2.JPG" height="220">
 
 ### Loisir
 * Pistes d'athlétisme
@@ -47,7 +47,7 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 
 * Objets moulés (roue de manutention)
 
-<img src="https://www.aliapur.fr/sites/default/files/5%20roues_%281%29.jpg" height="250"> <img src="https://www.aliapur.fr/sites/default/files/4%20roues_%281%29.jpg" height="250">
+<img src="https://www.aliapur.fr/sites/default/files/5%20roues_%281%29.jpg" height="220"> <img src="https://www.aliapur.fr/sites/default/files/4%20roues_%281%29.jpg" height="220">
 
 ## Objets faits maison à base de pneus entiers DIY
 * [Siège d'extérieur](https://www.buzzfeed.com/carolineemiller/turn-old-tires-into-colorful-outdoors-storage-seats?utm_term=.sbz2zeLQA#.fc7B9jlex)   -   Balançoire   -   Chaise en pneu ([tutorial instructables.com](http://www.instructables.com/id/Simply-The-tire-Chair/))   -   Pied de parasol   -   Pot de plante ([tutorial instructables.com](http://www.instructables.com/id/Creative-Plant-Pot-with-Car-Tires/))   -   Bassin d'eau ([tutorial instructables.com](http://www.instructables.com/id/Fish-pond-from-tractor-or-car-tires/))
