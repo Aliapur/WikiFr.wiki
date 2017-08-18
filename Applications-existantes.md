@@ -1,6 +1,6 @@
 Voici une liste d'appilications développées à base de pneus usés et les produits issus de son recyclage. Certaines sont exploitées à échelle industrielle tandis que d'autres sont des prototypes. La diversité des débouchés montre tout le potentiel de ces "déchets". C'est une liste non exhaustive à implémenter...
 
-### Travaux publics
+## Travaux publics
 * Ecran acoustiques
 <img src="https://www.aliapur.fr/sites/default/files/Ecran%20acoustique%201_%281%29.jpg" height="250">
 
@@ -17,10 +17,6 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 * Filtration d'eau
 
 <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic.JPG" height="250"> <img src="https://github.com/RatZillaS/Aliapur/blob/master/pictures/aglostic2.JPG" height="250">
-
-### Industrie
-* Fonderie
-* Aciérie
 
 ### Loisir
 * Pistes d'athlétisme
@@ -53,7 +49,7 @@ Voici une liste d'appilications développées à base de pneus usés et les prod
 <img src="https://www.aliapur.fr/sites/default/files/5%20roues_%281%29.jpg" height="250">
 <img src="https://www.aliapur.fr/sites/default/files/4%20roues_%281%29.jpg" height="250">
 
-### Objets faits maison à base de pneus entiers DIY
+## Objets faits maison à base de pneus entiers DIY
 * [Siège d'extérieur](https://www.buzzfeed.com/carolineemiller/turn-old-tires-into-colorful-outdoors-storage-seats?utm_term=.sbz2zeLQA#.fc7B9jlex)   -   Balançoire   -   Chaise en pneu ([tutorial instructables.com](http://www.instructables.com/id/Simply-The-tire-Chair/))   -   Pied de parasol   -   Pot de plante ([tutorial instructables.com](http://www.instructables.com/id/Creative-Plant-Pot-with-Car-Tires/))   -   Bassin d'eau ([tutorial instructables.com](http://www.instructables.com/id/Fish-pond-from-tractor-or-car-tires/))
  
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Whole%20tyres/outdoor%20seat.jpg" height="200"> <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Whole%20tyres/tyre-swing.jpg" height="200"> <img src="https://cdn.instructables.com/F4V/WCNZ/FYTCLULA/F4VWCNZFYTCLULA.RECTANGLE1.jpg" height="200">  <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/Whole%20tyres/sunshade.jpg" height="200"> <img src="https://cdn.instructables.com/FZI/G3SU/H05NL567/FZIG3SUH05NL567.MEDIUM.jpg" height="200"> <img src="https://cdn.instructables.com/FDO/3J03/GCJ1002H/FDO3J03GCJ1002H.MEDIUM.jpg" height="200">
@@ -66,3 +62,7 @@ Voici quelques créations, vous pouvez en retrouvez plus sur [leur page Facebook
 ## Filière énergétique
 * Cimenterie
 * Chauffage urbain
+
+## Industrie
+* Fonderie
+* Aciérie
