@@ -31,3 +31,10 @@ Une première couche de mélange est moulée et compressée. Puis une seconde co
 ### Divers
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/heart_1.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/star_1.jpg" height="300">
+
+### Ajouter vos créations avec le kit => [[Comment contribuer ?|Comment contribuer ?]]
+
+## Pour aller plus loin
+* [Tutoriel Moülkilles](https://hackmd.io/s/HyYIneGB-#)
+* [[Idées de création|Idées de création]]
+* [[Applications existantes|Applications existantes]]
