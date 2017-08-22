@@ -9,7 +9,7 @@ Il est aussi possible de créer des revêtements, de le compresser pour créer d
 * Granulats et poudre de caoutchouc - de 0 à 0.8mm, de 1 à 3mm & de 3 à 6mm (1kg de chaque)
 * Colle polyuréthane (bidon 1kg)
 
-[<img src="http://i.imgur.com/H9ap7rc.jpg" height="500">]
+<img src="http://i.imgur.com/H9ap7rc.jpg" height="300">
 
 # **Découvre le procédé en 2 minutes**
 
@@ -17,8 +17,8 @@ Il est aussi possible de créer des revêtements, de le compresser pour créer d
 
 ## Pour aller plus loin : 
 * [[Tutoriel d'utilisation|Tutoriel d'utilisation]]
-* [[Exemples de réalisations|Exemples de réalisations]]
-* [[Précautions & toxicité ?|Précautions & toxicité ?]]
+* [[Idées de création|Idées de création]]
+* [[Applications existantes|Applications existantes]]
 * [[Comment contribuer ?|Comment contribuer ?]]
 * [Groupe Facebook autour du Starter kit Aliapur](https://www.facebook.com/groups/638439859686467/)
 
