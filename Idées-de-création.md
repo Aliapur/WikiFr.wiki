@@ -1,5 +1,3 @@
-#  Idées de création avec le starter kit
-
 Cette page regroupe des idées qui peuvent être décrites plus en détails sur une nouvelle page dédiée à cette création. N'hésitez pas à mettre votre contact lorsque vous voulez contribuer à une idée pour être mis en relation avec d'autres intéressés. Vous pouvez aussi publier votre idée sur le groupe Facebook.
 
 Dans le but d'aider les makers, il faut essayer d'être le plus précis possible dans le description de l'idée : avantages, inconvénients, défis, produits similaires, techniques de fabrication...
