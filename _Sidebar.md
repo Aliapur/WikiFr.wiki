@@ -4,9 +4,10 @@
 * [[Contenu du kit|Le kit]]
 * [[Premiers pas avec le kit|Premiers pas avec le kit]]
 * [Tutoriel Moülkilles](https://hackmd.io/s/HyYIneGB-#)
+* [[Exemples de réalisations|Exemples de réalisations]]
 * [[Idées de création|Idées de création]]
 * [[Précautions & toxicité ?|Précautions & toxicité ?]]
-* [[Exemples de réalisations|Exemples de réalisations]]
+
 
 ### [[Comment contribuer ?|Comment contribuer ?]]
 ### [Groupe Facebook](https://www.facebook.com/groups/638439859686467/)
