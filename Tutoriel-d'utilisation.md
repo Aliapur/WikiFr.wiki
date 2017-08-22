@@ -39,3 +39,6 @@
 ## Résultat final
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/01%20first%20object/01_object.jpg" height="200">
+
+## Pour aller plus loin
+* [n tutoriel plus complet : création d'une Moülkille](https://hackmd.io/s/HyYIneGB-#)
