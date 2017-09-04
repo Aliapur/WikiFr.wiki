@@ -3,7 +3,7 @@
 ## Le kit d'essai
 * [[Contenu du kit|Le kit]]
 * [[Premiers pas avec le kit|Premiers pas avec le kit]]
-* [Tutoriel Moülkilles](https://hackmd.io/s/HyYIneGB-#)
+* [[Tutoriel Moülkilles|Tutoriel Möulkkilles]]
 * [[Exemples de réalisations|Exemples de réalisations]]
 * [[Idées de création|Idées de création]]
 * [[Précautions & toxicité ?|Précautions & toxicité ?]]
