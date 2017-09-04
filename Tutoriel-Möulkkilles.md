@@ -124,11 +124,3 @@ La recette n'est pas statique, n'hésitez pas à nous faire des retours sur cell
 
 ### [[Découvrez d'autres idées de création|Idées de création]]
 ### [[Découvrez les applications existantes|Applications existantes]]
-
-### Licence libre
-
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/fr/"><img alt="Licence Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/3.0/fr/88x31.png" /></a><br />Ce tutoriel et ces photos sont mis à disposition par Aliapur selon les termes de la <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/fr/">Licence Creative Commons Attribution -  Partage dans les Mêmes Conditions 3.0 France</a>. Cette licence vous autorise à : 
-*  **Partager** — copier, distribuer et communiquer le matériel par tous moyens et sous tous formats
-* **Adapter** — remixer, transformer et créer à partir du matériel pour toute utilisation, y compris commerciale.
-
-Plus d'infos dans le lien de la licence.
