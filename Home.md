@@ -11,13 +11,17 @@
 
 ## Kit de test Aliapur
 Aliapur a développé une version Beta du kit de test pour prototyper des objets par moulage à base de caoutchouc de pneus recyclés. 
-Le kit est proposé gratuitement aux makers, bricoleurs, créateurs, maquettistes et à tous les curieux, un échantillon pour qu'ils puissent accéder à une nouvelle ressource et imaginer de nouvelles réutilisations. Plus d'infos sur [[le kit|le kit]].
+Le kit est proposé gratuitement aux makers, bricoleurs, créateurs, maquettistes et à tous les curieux, un échantillon pour qu'ils puissent accéder à une nouvelle ressource et imaginer de nouvelles réutilisations. 
 
-#### Explore ce qui a déjà été réalisé par la communauté grâce au kit et ajoute tes créations ci-dessous : 
-* [Tutoriel de fabrication de quilles de Mölkky pour les premiers pas d'utilisation du starter kit](https://hackmd.io/s/HyYIneGB-#) 
-* [Rennes Open Source Circular Economy days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
-* ...*Pour ajouter vos créations, il suffit d'éditer cette page et d'ajouter les liens vers vos images, docs, tuto (bouton en haut à droite si connecté avec un compte GitHub)*...
-* Les échanges de la communauté sur [le groupe Facebook dédié](https://www.facebook.com/groups/638439859686467/) 
+<img src="http://i.imgur.com/H9ap7rc.jpg" width="300">
+
+Les matériaux comportent des caractéristiques techniques très intéressantes : 
+* **perméable ou imperméable** selon la taille du granulat et sa compression
+* **absorbe les chocs** et **limite les vibrations**
+* **anti-dérapant**
+* **imputrécible**
+
+=> Plus d'infos sur [[le kit|le kit]].
 
 ---
 
