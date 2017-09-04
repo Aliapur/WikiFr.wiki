@@ -44,6 +44,8 @@
 * En chauffant légèrement le mélange à 50-60°C pendant quelques heures (dépendant de l'épaisseur du moule). De plus hautes température baisseraient le temps de prise mais une odeur désagréable en résulterait.
 * Des accélérateurs chimiques existent
 
+
 ## Pour aller plus loin
+* [[Le tutoriel de fabrication des Möulkkilles|Tutoriel Möulkkilles]]
 * [[Exemples de réalisations|Exemples de réalisations]]
 * [Un tutoriel plus complet : création d'une Moülkille](https://hackmd.io/s/HyYIneGB-#)
