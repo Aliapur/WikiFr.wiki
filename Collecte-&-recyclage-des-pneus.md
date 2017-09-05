@@ -2,10 +2,16 @@
 Les systèmes de collecte sont différents selon le pays. En France, c'est la responsabilité du producteur : fabricants et impotateurs de pneus neufs prennent en charge la collecte, le transport et le recyclage. Ils ont donc créé un éco-organisme dédié, Aliapur, qui collecte une éco-contribution pour chaque nouveau pneu apparaissant sur le territoire.
 
 Pour en savoir plus sur la récupération organisée par Aliapur : 
-* [[Cycle de vie d'un pneu en France|Cycle de vie d'un pneu en France]]
-* Noms et lieux des [[Les collecteurs|Les collecteurs]] and [[transformation plants|Aliapur: transformation plants in France]]
+* Cycle de vie d'un pneu en France|Cycle de vie d'un pneu en France
 
-En Europe différents systèmes coexistent. [[Gestion des pneus usés en Europe|Management of used tyres in Europe]]
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/System/aliapur_system.jpg" height="800">
+
+* Noms et lieux des [[Les collecteurs|Les collecteurs]]
+* Noms et lieux des usines de transformation des pneus en broyats en France
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/System/aliapur_transformationmap.png" height="400">
+
+En Europe différents systèmes coexistent. [[Gestion des pneus usés en Europe|Gestion des pneus usés en Europe]]
 
 ## Trois manières différentes de recycler un pneu
 
