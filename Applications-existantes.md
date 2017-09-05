@@ -71,5 +71,5 @@ Voici quelques créations, vous pouvez en retrouvez plus sur [leur page Facebook
 
 ## Pour aller plus loin
 * [[La collecte et le recyclage des pneus|Collecte & recyclage des pneus]]
-* [[Le starter kit pour essayer les matériaux|Starter kit]]
+* [[Le starter kit pour essayer les matériaux|Le kit]]
 * [[Les idées de création|Idées de création]]
