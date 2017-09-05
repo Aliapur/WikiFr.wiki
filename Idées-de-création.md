@@ -4,7 +4,6 @@ Dans le but d'aider les makers, il faut essayer d'être le plus précis possible
 
 Vous pouvez contribuer à cette page en ajoutant des idées et en créant ou modifiant les pages développant une idée. [[Comment contribuer ?|Comment contribuer ?]]
 
-
 ## Liste par catégories
 ### Travaux publics
 * ["Rubber ways"](https://github.com/Aliapur/Wiki/wiki/Idea-%3A-%22Rubber-ways%22) Chemins antidérapants utiles pour guider les malvoyants
@@ -18,8 +17,10 @@ Vous pouvez contribuer à cette page en ajoutant des idées et en créant ou mod
 * Bouchons d'oreille, casques et chaussures de sécurité
 * Panneaux textiles faits à partir de fibres textiles agglomérées issues de pneus usagés
 * Murs végétalisés avec des sacs en caoutchouc
+* Pot de fleur/jardinière
 
 ### Animaux
+* Tapis pour animaux en stabulation
 * ["Recycat"](https://github.com/Aliapur/Wiki/wiki/Idea%3A-%22Recycat%22) Litière ré-utilisable
 * [Cat scratching post](https://github.com/Aliapur/Wiki/wiki/Idea%3A-Cat-scratching-post) Matériau pour tour de chat
 
@@ -27,7 +28,7 @@ Vous pouvez contribuer à cette page en ajoutant des idées et en créant ou mod
 * [Table mat](https://github.com/Aliapur/Wiki/wiki/Idea%3A-Table-mat) Tapis pour protection à la chaleur
 * Sacs réutilisables semi-rigid
 * Filament pour impression 3D
-* Vétements et chaussures
+* Vêtements et chaussures
 * Pochette d'ordinateur portable
 
 ### Sport
@@ -38,3 +39,8 @@ Vous pouvez contribuer à cette page en ajoutant des idées et en créant ou mod
 * Poignées ergonomiques (sur-mesure) pour bâton de marche, pagaies
 * Selle de vélo
 * Protections genoux et coudes
+
+### => Pour plus d'inspiration découvrez les [[applications existantes|Applications existantes]]
+
+### Pour aller plus loin
+* [[Collecte & recyclage des pneus|Collecte & recyclage des pneus]]
