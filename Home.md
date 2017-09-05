@@ -26,7 +26,6 @@ Les matériaux comportent des caractéristiques techniques très intéressantes 
 ---
 
 ## Pour aller plus loin :
-* [[Le kit|Le kit]]
 * [[Idées de création|Idées de création]]
 * [[Applications existantes|Applications existantes]]
 * [[Comment contribuer ?|Comment contribuer ?]]
