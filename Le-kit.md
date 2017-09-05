@@ -18,18 +18,18 @@ Les matériaux comportent des caractéristiques techniques très intéressantes 
 ---
 
 #### Explore ce qui a déjà été réalisé par la communauté grâce au kit et ajoute tes créations ci-dessous : 
-* [[Tutoriel de fabrication de quilles de Mölkky pour faire ses premiers pas avec le kit|Tutoriel Möulkkille]]
+* [[Tutoriel de fabrication de quilles de Mölkky pour faire ses premiers pas avec le kit|Tutoriel Möulkkilles]]
 * [Rennes Open Source Circular Economy days 2017 (10 June 2017)](https://github.com/Aliapur/Wiki/blob/master/Rennes/OSCEdays17.md)
 * ...*Pour ajouter vos créations, il suffit d'éditer cette page et d'ajouter les liens vers vos images, docs, tuto (bouton en haut à droite si connecté avec un compte GitHub)*...
 * Les échanges de la communauté sur [le groupe Facebook dédié](https://www.facebook.com/groups/638439859686467/) 
 
 ---
 
-### Premiers pas avec le kit ? [[Découvrez le procédé|Premiers pas avec le kit]]
+### => Premiers pas avec le kit ? [[Découvrez le procédé|Premiers pas avec le kit]]
 
-## Pour aller plus loin : 
+### Pour aller plus loin : 
 * [[Idées de création|Idées de création]]
 * [[Applications existantes|Applications existantes]]
 * [[Comment contribuer ?|Comment contribuer ?]]
 
-### Rejoignez le [groupe Facebook](https://www.facebook.com/groups/638439859686467/) pour échanger à propos du starter kit et des ré-utilisations de pneus usagés.
+#### Rejoignez le [groupe Facebook](https://www.facebook.com/groups/638439859686467/) pour échanger à propos du starter kit et des ré-utilisations de pneus usagés.
