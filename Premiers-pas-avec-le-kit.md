@@ -39,13 +39,15 @@
 1. L'objet résultant peut légrèment perdre des bouts lorsqu'il n'est pas compresser. Il est possible d'obtenir des objets plus solide en compressant lors du moulage.
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/case%20study/rubber%20tiles/07_tiles.png" height="250">
 
-2. Il est possible d'accélérer la prise de la colle
-* En ajoutant un peu d'eau (1 c.à.s) dans le mélange
-* En chauffant légèrement le mélange à 50-60°C pendant quelques heures (dépendant de l'épaisseur du moule). De plus hautes température baisseraient le temps de prise mais une odeur désagréable en résulterait.
-* Des accélérateurs chimiques existent
+2. Il est possible d'accélérer la prise de la colle 
+Dans la deuxième version du starter kit, l'accélérateur chimique est présent pour une prise en 1h. Sinon : 
+* ajouter un peu d'eau (1 c.à.s) dans le mélange
+* chauffer légèrement le mélange à 50-60°C pendant quelques heures (dépendant de l'épaisseur du moule). De plus hautes température baisseraient le temps de prise mais une odeur désagréable en résulterait. 
 
+---
 
-## Pour aller plus loin
-* [[Le tutoriel de fabrication des Möulkkilles|Tutoriel Möulkkilles]]
+### => Plus d'astuces sur le procédé dans [[le tutoriel de fabrication des Möulkkilles|Tutoriel Möulkkilles]]
+
+### Pour aller plus loin
 * [[Exemples de réalisations|Exemples de réalisations]]
 * [Un tutoriel plus complet : création d'une Moülkille](https://hackmd.io/s/HyYIneGB-#)
