@@ -4,7 +4,12 @@
 
 [Tutoriel](https://hackmd.io/s/S1-GNAvzW#-essayer-de-mouler-des-quilles-de-m%C3%B6lkky-)
 
-<img src="https://framapic.org/IwksVm92n3p5/2vsJJC2vgnzz" height="300">
+<img src="http://i.imgur.com/6PfLJpd.jpg" height=300>
+
+### Vase mural
+
+<img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/Vase%20mural1.jpg" height=300> <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/Vase%20mural2.jpg" height=300>
+
 
 ### Tapis d'entrée
 
