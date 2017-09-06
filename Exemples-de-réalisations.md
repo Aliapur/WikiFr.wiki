@@ -1,8 +1,6 @@
 ## Cette page est faite pour vous inspirer des réalisations expérimentées par les possesseurs du starter kit, elle est a implémentée avec vos propres créations
 
-### Quille de Mölkky
-
-[Tutoriel](https://hackmd.io/s/S1-GNAvzW#-essayer-de-mouler-des-quilles-de-m%C3%B6lkky-)
+### Quille de Mölkky => [Tutoriel](https://hackmd.io/s/S1-GNAvzW#-essayer-de-mouler-des-quilles-de-m%C3%B6lkky-)
 
 <img src="http://i.imgur.com/6PfLJpd.jpg" height=300>
 
@@ -11,14 +9,11 @@
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/Vase%20mural1.jpg" height=300> <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/Vase%20mural2.jpg" height=300>
 
 
-### Tapis d'entrée
-
-[Tutoriel](https://hackmd.io/s/S1-GNAvzW#-tapis-pour-la-mce-lieu-de-l%E2%80%99%C3%A9v%C3%A9nement-)
+### Tapis d'entrée => [Tutoriel](https://hackmd.io/s/S1-GNAvzW#-tapis-pour-la-mce-lieu-de-l%E2%80%99%C3%A9v%C3%A9nement-)
 
 <img src="http://i.imgur.com/9jFE6lD.jpg" height="300">
 
-### Bouteille
-La bouteille a due être découpée pour sortir le mélange solidifié.
+### Bouteille (elle a due être découpée pour sortir le mélange solidifié)
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_1.jpg" height="300">
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/starter%20kit/sample%20objects/bottle_3.jpg" height="300">
