@@ -23,6 +23,11 @@ Les matériaux comportent des caractéristiques techniques très intéressantes 
 
 => Plus d'infos sur [[le kit|le kit]].
 
+## OpenWaste 
+Ce wiki fait partie de la démarche OpenWaste qui s'étend à d'autres déchets-ressources. Pour plus d'infos rendez-vous sur [openwaste.io](http://openwaste.io).
+
+Un marathon créatif (hackathon) est organisé du 24 au 26 Novembre au TechShop de Paris pour imaginer et prototyper durant un weekend, de nouvelles réutilisations des déchets comme les pneus usagés.
+ 
 ---
 
 ## Pour aller plus loin :
