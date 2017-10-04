@@ -10,7 +10,7 @@ Conclusion:
 * **DÉCOUPE LASER FORTEMENT DÉCONSEILLÉE** à cause de l'inflammabilité
 * Des essais pourrait néanmoins être pertinents avec une découpeuse fonctionnant sous atmosphère inerte
 
-Photos de l'essai
+Photos de l'essai: traits de découpe visible sur la 2ème photo
 
 <img src="https://github.com/Aliapur/WikiFr/blob/master/d%C3%A9coupe%20laser/disque.JPG" height="200">
 <img src="https://github.com/Aliapur/WikiFr/blob/master/d%C3%A9coupe%20laser/plaque%20decoupee.JPG" height="200">
