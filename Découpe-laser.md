@@ -13,4 +13,4 @@ Conclusion:
 Photos de l'essai
 
 <img src="https://github.com/Aliapur/WikiFr/blob/master/d%C3%A9coupe%20laser/disque.JPG" height="200">
-<img src="https://github.com/Aliapur/WikiFr/blob/master/d%C3%A9coupe%20laser/plaque.JPG" height="200">
+<img src="https://github.com/Aliapur/WikiFr/blob/master/d%C3%A9coupe%20laser/plaque%20decoupee.JPG" height="200">
