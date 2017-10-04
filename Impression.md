@@ -29,6 +29,11 @@ Conclusion:
 * Une odeur se dégage à cause de la mise en température
 * **TECHNIQUE DÉCONSEILLÉE**
 
-Photos de la machine:
+Photo de la machine:
 
 <img src="https://github.com/Aliapur/WikiFr/blob/master/Impression/Sublimation/sublimation.jpg" height="200">
+
+Photos avant/après:
+
+<img src="https://github.com/Aliapur/WikiFr/blob/master/Impression/Sublimation/tapis_avant.JPG" height="200">
+<img src="https://github.com/Aliapur/WikiFr/blob/master/Impression/Sublimation/tapis_apres.JPG" height="200">
