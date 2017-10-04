@@ -42,7 +42,9 @@ Des essais de moulage de petites pièces.
 
 4. le résultat final
 
-<img src="https://github.com/Aliapur/WikiFr/blob/master/Moulage%20silicone/objets.JPG" height="300">
+<img src="https://github.com/Aliapur/WikiFr/blob/master/Moulage%20silicone/figurine_moulee.JPG" height="300">
+
+<img src="https://github.com/Aliapur/WikiFr/blob/master/Moulage%20silicone/balle_moulee.JPG" height="300">
 
 Le résultat est assez satisfaisant. Néanmoins la forme reste grossière, à cause de la structure déjà pâteuse du silicone dès la phase de formage du moule. Il semble donc nécessaire de réserver cette méthode pour des premières phases grossières de prototypage.
 
