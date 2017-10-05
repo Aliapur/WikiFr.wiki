@@ -7,6 +7,7 @@ Ici se trouve les éléments pouvant être utiles lors de l'évènement, notamme
 * [[Découpe laser|Découpe laser]]
 * [[Fraisage|Fraisage]]
 * [[Impression|Impression]]
+* [[Impression 3D|Impression 3D]]
 * [[Moulage résine Prolab|Moulage résine Prolab]]
 
 **Autres**
