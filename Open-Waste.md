@@ -1,4 +1,5 @@
-Ici se trouve les éléments pouvant être utiles lors de l'évènement OpenWaste, notamment les comptes-rendus des essais réalisés sur l'équipement disponible au Techshop de Paris-Ivry
+Open Waste est un marathon créatif qui aura lieu du 24 au 26 novembre prochain au Techshop de Paris-Ivry.
+Ici se trouve les éléments pouvant être utiles lors de l'évènement, notamment les comptes-rendus des essais réalisés sur l'équipement disponible au Techshop.
 
 **Équipement Techshop**
 * [[Couture|Couture]]
