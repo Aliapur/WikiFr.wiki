@@ -6,7 +6,7 @@
 * [[Tutoriel Moülkilles|Tutoriel Möulkkilles]]
 * [[Exemples de réalisations|Exemples de réalisations]]
 * [[Idées de création|Idées de création]]
-* [[Précautions & toxicité ?|Précautions & toxicité ?]]
+* [[Précautions & toxicité ?|Précautions &amp; toxicité ?]]
 
 
 ### [[Comment contribuer ?|Comment contribuer ?]]
@@ -14,5 +14,5 @@
 ### [[Open Waste|Open Waste]]
 
 ## Cycle de vie des pneus
-* [[Collecte & recyclage des pneus|Collecte-&-recyclage-des-pneus]]
+* [[Collecte & recyclage des pneus|Collecte-&amp;-recyclage-des-pneus]]
 * [[Applications existantes|Applications existantes]]
