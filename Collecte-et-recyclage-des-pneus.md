@@ -2,7 +2,7 @@
 Les systèmes de collecte sont différents selon le pays. En France, c'est la responsabilité du producteur : fabricants et impotateurs de pneus neufs prennent en charge la collecte, le transport et le recyclage. Ils ont donc créé un éco-organisme dédié, Aliapur, qui collecte une éco-contribution pour chaque nouveau pneu apparaissant sur le territoire.
 
 Pour en savoir plus sur la récupération organisée par Aliapur : 
-* Cycle de vie d'un pneu en France|Cycle de vie d'un pneu en France
+* Cycle de vie d'un pneu en France
 
 <img src="https://github.com/Aliapur/Wiki/blob/master/pictures/System/aliapur_system.jpg" height="800">
 
