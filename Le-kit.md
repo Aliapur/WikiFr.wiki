@@ -1,6 +1,8 @@
 Aliapur a développé une version un kit de test pour prototyper des objets par moulage à base de caoutchouc de pneus recyclés. 
 
-Le kit est proposé gratuitement aux makers, bricoleurs, créateurs, maquettistes et à tous les curieux pour qu'ils puissent accéder à une nouvelle ressource, la tester et imaginer de nouvelles réutilisations ! Le kit est disponible gratuitement (en France seulement).
+Le kit est proposé gratuitement aux makers, bricoleurs, créateurs, maquettistes et à tous les curieux pour qu'ils puissent accéder à une nouvelle ressource, la tester et imaginer de nouvelles réutilisations ! 
+
+**Le kit est disponible gratuitement en France en le commandant via [ce formulaire](https://aliapur.typeform.com/to/JcBKfs).**
 
 
 Les matériaux comportent des caractéristiques techniques très intéressantes : 
