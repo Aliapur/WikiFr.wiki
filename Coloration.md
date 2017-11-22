@@ -1,4 +1,4 @@
-Essais de coloration avec différents pigments minéraux. Pour cet essai:
+Essais de coloration de la **surface** avec différents pigments minéraux. Pour cet essai:
 1. Ajout de 10% en masse du pigment dans le liant puis homogénéisation
 2. Mélange de cette préparation au granulat (5% en masse).
 
