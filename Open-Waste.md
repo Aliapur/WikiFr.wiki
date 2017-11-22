@@ -14,6 +14,7 @@ Plus d'infos sur l'événement de Novembre et les rencontres de préparation [IC
 
 **Autres**
 * [[Adhérence|Adhérence]]
+* [[Coloration|Coloration]]
 * [[Exemples de réalisations|Exemples de réalisations]]
 * [[Moulage : silicone|Moulage : silicone]]
 * [[Moulage et assemblage de cylindres|Moulage et assemblage de cylindres]]
