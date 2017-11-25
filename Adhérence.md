@@ -7,7 +7,7 @@ Matériau: granulats 1-3mm non compressés + liant PU + accélérateur
 
 | pas d'adhérence | adhérence | forte adhérence |
 |---|---|---|
-| Bois, [[silicone|Moulage : silicone]], film de protection plaque PMMA | PE pour thermoformage | PLA, ABS, PMMA |
+| | Bois, [[Moulage : silicone]], film de protection plaque PMMA | PE pour thermoformage | PLA, ABS, PMMA |
 
 <img src="https://github.com/Aliapur/WikiFr/blob/master/Adh%C3%A9rence/adherence_1.JPG" height="200">
 
